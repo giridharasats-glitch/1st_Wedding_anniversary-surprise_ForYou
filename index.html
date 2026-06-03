@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>
+    ❤️ Giri & Navi ❤️
+</title>
+
+<link rel="stylesheet"
+      href="style.css">
+
+</head>
+
+<body>
+
+<div id="startPage" class="page">
+
+    <div class="card">
+
+        <h1>❤️ My Dearest MuttaKanni ❤️</h1>
+
+        <p>
+            Before anything begins…  
+            I want to pause this moment just for you 💕
+        </p>
+
+        <p>
+            In this noisy world…  
+            you are my peace… my smile… my home ❤️
+        </p>
+
+        <p>
+            Every second with you feels like a beautiful dream  
+            that I never want to wake up from 💖
+        </p>
+
+        <p>
+            I made this small journey…  
+            not as a website… but as my heart speaking to you 🌹
+        </p>
+
+        <p>
+            So come closer…  
+            and let’s walk again through our love… memory by memory 💞
+        </p>
+
+        <p>
+            Ready, my love? ❤️
+        </p>
+
+        <button onclick="startJourney()" class="btn">
+            Start Our Love Journey ❤️
+        </button>
+
+    </div>
+
+</div>
+
+<!-- LOGIN PAGE -->
+
+<div id="loginPage"
+     class="page">
+
+    <div class="card">
+
+        <h1>
+            ❤️ Welcome My Love Navi❤️
+        </h1>
+
+        <p>
+            Please enter the secret
+            credentials to continue
+        </p>
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Username">
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Password">
+
+        <button
+            onclick="checkLogin()">
+            Unlock ❤️
+        </button>
+
+        <p id="loginError"></p>
+
+    </div>
+
+</div>
+
+<!-- OUR FIRST IMAGE PAGE -->
+<div id="introImagePage" class="page hidden">
+
+    <div class="card">
+
+        <h1>❤️ Us ❤️</h1>
+
+        <img src="ours.png" class="journeyImage">
+
+        <p>
+            One picture… many memories ❤️
+        </p>
+
+        <button onclick="goToWelcomePage()">
+            Continue ❤️
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- WELCOME PAGE -->
+
+<div id="welcomePage"
+     class="page hidden">
+
+    <div class="card">
+
+        <h1>
+            ❤️ Happy 1st Wedding Anniversary ❤️
+        </h1>
+
+        <h2>
+            Giri ❤️ Navi
+        </h2>
+
+        <p>
+
+            One year completed...
+
+            Many memories created...
+
+            Many dreams achieved...
+
+            And many more waiting
+            for us...
+
+        </p>
+
+        <p>
+
+            Thank you for being
+            my best friend,
+            my love,
+            my wife,
+            and my happiness.
+
+        </p>
+
+        <button onclick="goToReadyPage()">
+   		 Continue ❤️
+	</button>
+
+    </div>
+
+</div>
+
+<!-- READY PAGE -->
+<div id="readyPage" class="page hidden">
+
+    <div class="card">
+
+        <h1>❤️ Are You Ready For A Small Quiz? ❤️</h1>
+
+        <p>
+            This quiz is full of our memories 💖
+        </p>
+
+        <button onclick="startFunQuiz()">
+            Yes ❤️
+        </button>
+
+        <button onclick="notReady()">
+            No 😄
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- FUN QUIZ -->
+
+<div id="funQuizPage"
+     class="page hidden">
+
+    <div class="card">
+
+        <h2 id="funQuestionNo"></h2>
+
+        <h3 id="funQuestion"></h3>
+
+        <div id="funOptions"></div>
+
+    </div>
+
+</div>
+
+
+
+<!-- LOVE MESSAGE -->
+
+<div id="loveMessagePage"
+     class="page hidden">
+
+    <div class="card">
+
+        <h1>
+            ❤️ Thank You My Love ❤️
+        </h1>
+
+        <p>
+
+            Thank you for loving me,
+            supporting me,
+            caring for me,
+            and standing beside me.
+
+        </p>
+
+        <p>
+
+            Every moment with you
+            is precious.
+
+        </p>
+
+        <h2>
+
+            I Love You So Much ❤️
+
+        </h2>
+
+        <button
+            onclick="continueFunQuiz()">
+
+            Continue ❤️
+
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- REAL QUIZ START -->
+
+<div id="realQuizIntroPage"
+     class="page hidden">
+
+    <div class="card">
+
+        <h1>
+            😄 Wait Wait Wait diiii Muttakanni...
+        </h1>
+
+        <h2>
+            The Quiz Is Not Completed Yet (Ennu mudiyala diii koranguuu Kutty....)
+        </h2>
+
+        <h1>
+            ❤️ The Real Quiz Starts Now ❤️
+        </h1>
+
+        <p>
+
+            Let's see how many
+            beautiful memories
+            you remember ❤️
+
+        </p>
+
+        <button
+            onclick="startRealQuiz()">
+
+            Start Real Quiz ❤️
+
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- REAL QUIZ -->
+
+<div id="realQuizPage"
+     class="page hidden">
+
+    <div class="card">
+
+        <h2 id="realQuestionNo"></h2>
+
+        <h3 id="realQuestion"></h3>
+
+        <div id="realOptions"></div>
+
+    </div>
+
+</div>
+
+<div id="newJourneyPage" class="page hidden">
+
+    <div class="card">
+
+        <h1>❤️ Our New Journey Begins ❤️</h1>
+
+        <p>
+            Every memory we created…  
+            every smile we shared…  
+            has beautifully brought us to this moment 💕
+        </p>
+
+        <p>
+            Now the story is not about the past…  
+            it is about our future together ❤️
+        </p>
+
+        <h2>
+            Welcome to our New Chapter — Our Little Family Journey 👶💖
+        </h2>
+
+        <p>
+            The next 5 questions are not just a quiz…  
+            they are our dreams, our hopes, and our future ❤️
+        </p>
+
+        <p>
+            From this moment…  
+            we are not just Giri & Navi…  
+            we are a growing family of love 💕
+        </p>
+
+        <h2>
+            Shall we grow together… forever? ❤️
+        </h2>
+
+        <button onclick="continueRealQuiz()" class="btn">
+            Yes, Let’s Continue Our Journey ❤️
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- RESULT PAGE -->
+
+<div id="resultPage"
+     class="page hidden">
+
+<button onclick="shareOnWhatsApp()" class="shareBtn">
+    💚 Share on WhatsApp
+</button>
+
+    <div class="card">
+
+        <h1>
+            ❤️ Quiz Result ❤️
+        </h1>
+
+        <h2 id="scoreText"></h2>
+
+        <p id="scoreMessage"></p>
+
+        <h3>
+
+            Don't worry if your score
+            is low ❤️
+
+            This quiz is just for
+            entertainment and fun.
+
+        </h3>
+
+        <button
+            onclick="showAnniversaryPage()">
+
+            Continue ❤️
+
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- ANNIVERSARY PAGE -->
+
+<div id="anniversaryPage"
+     class="page hidden">
+
+    <div class="card">
+
+        <h1>
+            ❤️ Happy 1st Wedding Anniversary My Dear Muttakanni...❤️
+        </h1>
+
+        <p>
+
+            From childhood friends
+            to life partners...
+
+        </p>
+
+        <p>
+
+            From friendship
+            to love...
+
+        </p>
+
+        <p>
+
+            From love
+            to marriage...
+
+        </p>
+
+        <p>
+
+            From two hearts
+            to three soon...
+
+        </p>
+
+        <p>
+
+            Every moment with you
+            is my favourite chapter
+            of life...
+
+        </p>
+
+        <p>
+
+            Thank You God
+            for this beautiful
+            journey!!!!
+
+        </p>
+
+        <button onclick="showGiftPage()">
+   		 Continue ❤️
+	</button>
+
+    </div>
+
+</div>
+
+
+<!-- GIFT NOTE PAGE -->
+<div id="giftPage" class="page hidden">
+
+    <div class="card">
+
+        <h1>❤️ My Love Korangu Kutty.... ❤️</h1>
+
+        <p style="line-height:1.6">
+
+            Actually I had planned something special for you — a mini album with all our memories 💖  
+            But unfortunately the shop was not able to print it as expected, so I couldn’t make it happen.
+
+            <br><br>
+
+            I’m really sorry for that, my love 🙏
+
+            <br><br>
+
+            Please accept this small digital version of our journey instead ❤️  
+            I hope you will forgive me and feel the love behind this effort.
+
+            <br><br>
+
+            If you accept this gift, it means everything to me 💕  
+            If you don’t like it, tell me what you want — I will make it better for you.
+
+            <br><br>
+
+            Sorry… and I love you so much ❤️
+
+        </p>
+
+        <button onclick="showImagePage()">
+            Accept Gift ❤️
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- IMAGE PAGE -->
+
+<div id="imagePage"
+     class="page hidden">
+
+    <div class="card">
+
+        <h1>
+            ❤️ Our Life Journey ❤️
+        </h1>
+
+        <img
+            src="lifejourney_images.png"
+            alt="Life Journey"
+            class="journeyImage">
+
+        <button
+            onclick="showFinalPage()">
+
+            Continue ❤️
+
+        </button>
+
+    </div>
+
+</div>
+
+<div class="heart-bg" id="heart-bg"></div>
+
+
+
+<!-- FINAL LOVE LETTER -->
+
+<div id="finalPage"
+     class="page hidden">
+
+    <div class="card">
+
+        <h1>
+
+            ❤️ My Love Navi (Panni Kutty...) ❤️
+
+        </h1>
+
+        <h2>
+
+            Thank You For Everything
+
+        </h2>
+
+        <p>
+
+            Looking back,
+            every memory,
+            every smile,
+            every journey,
+            every challenge,
+            and every achievement
+            feels special because
+            you were with me.
+
+        </p>
+
+        <p>
+
+            This first year
+            of marriage has been
+            the happiest chapter
+            of my life.
+
+        </p>
+
+        <p>
+
+            I am excited for
+            all the chapters
+            waiting ahead.
+
+        </p>
+
+        <p>
+
+            I Love You Today ❤️
+
+        </p>
+
+        <p>
+
+            I Love You Tomorrow ❤️
+
+        </p>
+
+        <p>
+
+            I Love You Forever ❤️
+
+        </p>
+
+        <h2>
+
+            Yours Always,
+
+        </h2>
+
+        <h1>
+
+            ❤️ With All My Love, Always Yours Giri ❤️
+
+        </h1>
+
+<div style="text-align:center; margin-top:20px;">
+    <button onclick="showRatingPage()" class="btn">
+        Continue ❤️
+    </button>
+</div>
+
+
+    </div>
+
+</div>
+
+
+
+<div id="ratingPage" class="page hidden">
+
+    <div class="card">
+
+        <h1>💖 My Honest Feelings About You 💖</h1>
+
+        <p>Before you see the final surprise… I want to tell you something ❤️</p>
+
+        <p>You mean more to me than any words can explain 💕</p>
+
+        <hr>
+
+        <h2>🌹 Your Ratings From My Heart 🌹</h2>
+
+        <p>💡 Creativity: ⭐⭐⭐⭐⭐ (Endless imagination of love)</p>
+        <p>❤️ Love: ⭐⭐⭐⭐⭐ (Infinite & unconditional)</p>
+        <p>💞 Caring: ⭐⭐⭐⭐⭐ (Always thinking of you)</p>
+        <p>🌙 Emotional Connection: ⭐⭐⭐⭐⭐ (Soul to soul)</p>
+        <p>💍 Wife of My Life: ⭐⭐⭐⭐⭐ (Forever & ever)</p>
+
+        <br>
+
+        <h2>💝 Final Message</h2>
+
+        <p>
+            If I could give you anything in this world…  
+            I would still choose YOU again and again ❤️
+        </p>
+
+        <p>
+            Everything I built… this website… this journey…  
+            is just to see your smile 💖
+        </p>
+
+        <br>
+
+        <h2>🎁 One Last Question</h2>
+
+        <p>
+            Can I get a small gift from you? 😘  
+            Not something expensive… just your smile, your hug, and your forever ❤️
+        </p>
+
+        <button onclick="showSurprise()" class="btn">
+            Yes, Show Surprise 🎁
+        </button>
+
+    </div>
+</div>
+
+<div id="surprisePage" class="page hidden">
+
+    <div class="card">
+
+        <h1>🎁 Surprise For You ❤️</h1>
+
+        <p>
+            You already gave me the best gift in the world…  
+            Your Love 💖
+        </p>
+
+        <p>
+            So I don’t need anything else…  
+            Just stay with me forever ❤️
+        </p>
+
+        <h2>💞 I Love You diiii Korangu kutty.... 💞</h2>
+
+        <h1>❤️ Forever Yours — Giri ❤️</h1>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+<audio id="bgMusic"></audio>
+
+</body>
+</html>
